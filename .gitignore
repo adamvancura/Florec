@@ -1,0 +1,4 @@
+node_modules/
+klient/node_modules/
+florbal-server/node_modules/
+.env
